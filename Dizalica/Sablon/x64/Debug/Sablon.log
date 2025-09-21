@@ -1,0 +1,5 @@
+﻿  main.cpp
+C:\Users\acacv\OneDrive\Desktop\V9\SimpleText.h(261,59): warning C4267: 'argument': conversion from 'size_t' to 'GLsizei', possible loss of data
+  (compiling source file 'main.cpp')
+  
+  Sablon.vcxproj -> C:\Users\acacv\OneDrive\Desktop\V9\x64\Debug\Sablon.exe
